@@ -1,0 +1,6 @@
+{
+  "name": "ប្រព័ន្ធលក់ទំនិញ (Khmer Sales POS)",
+  "description": "ប្រព័ន្ធគ្រប់គ្រងការលក់ និងស្តុកទំនិញទំនើបសម្រាប់ហាងលក់រាយ គាំទ្ររូបិយប័ណ្ណពីរ (USD/KHR) ជាមួយវិក្កយបត្រ និងរបាយការណ៍លម្អិត។",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
